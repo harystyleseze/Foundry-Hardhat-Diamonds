@@ -5,8 +5,6 @@ import {AppStorage, LibAppStorage, Listing} from "../libraries/AppStorage.sol";
 import {LibERC721} from "../libraries/LibERC721.sol";
 import {LibERC20} from "../libraries/LibERC20.sol";
 
-/// @title MarketplaceFacet
-/// @notice Buy and sell NFTs priced in the Diamond's ERC20 currency
 contract MarketplaceFacet {
     error NotTokenOwner();
     error NotSeller();

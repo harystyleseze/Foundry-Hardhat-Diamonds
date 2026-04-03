@@ -5,8 +5,6 @@ import {AppStorage, LibAppStorage, TokenTraits} from "../libraries/AppStorage.so
 import {LibERC721} from "../libraries/LibERC721.sol";
 import {LibSVG} from "../libraries/LibSVG.sol";
 
-/// @title SVGFacet
-/// @notice On-chain SVG art generation -- replaces MetadataFacet's tokenURI selector
 contract SVGFacet {
     function tokenURI(uint256 tokenId) external view returns (string memory) {
         LibERC721._requireOwned(tokenId);

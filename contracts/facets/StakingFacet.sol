@@ -5,8 +5,6 @@ import {AppStorage, LibAppStorage, StakeInfo} from "../libraries/AppStorage.sol"
 import {LibERC721} from "../libraries/LibERC721.sol";
 import {LibERC20} from "../libraries/LibERC20.sol";
 
-/// @title StakingFacet
-/// @notice Stake NFTs to earn ERC20 rewards over time
 contract StakingFacet {
     error NotStakeOwner();
     error TokenNotStaked();

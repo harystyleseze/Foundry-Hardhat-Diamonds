@@ -6,8 +6,6 @@ import {LibDiamond} from "../libraries/LibDiamond.sol";
 import {LibMultisig} from "../libraries/LibMultisig.sol";
 import {IDiamondCut} from "../interfaces/IDiamondCut.sol";
 
-/// @title MultisigDiamondCutFacet
-/// @notice N-of-M multisig-controlled diamond cuts -- replaces owner-only DiamondCutFacet
 contract MultisigDiamondCutFacet {
     event ProposalCreated(uint256 indexed proposalId, address indexed proposer);
     event ProposalConfirmed(uint256 indexed proposalId, address indexed signer);

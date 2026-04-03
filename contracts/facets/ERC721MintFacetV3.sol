@@ -5,8 +5,6 @@ import {AppStorage, LibAppStorage, TokenTraits} from "../libraries/AppStorage.so
 import {LibERC721} from "../libraries/LibERC721.sol";
 import {LibDiamond} from "../libraries/LibDiamond.sol";
 
-/// @title ERC721MintFacetV3
-/// @notice Mint with on-chain trait assignment for SVG generation
 contract ERC721MintFacetV3 {
     function mint(address to) external returns (uint256 tokenId) {
         LibDiamond.enforceIsContractOwner();
